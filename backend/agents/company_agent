@@ -1,0 +1,32 @@
+import re
+from backend.llama3_wrapper import get_gemma_response
+
+def extract_company_name(user_prompt: str) -> str:
+    companies = [
+        "tcs", "infosys", "zoho", "wipro", "hcl", "amazon", "google",
+        "microsoft", "accenture", "cognizant", "ibm", "oracle", "deloitte"
+    ]
+    for company in companies:
+        if company in user_prompt.lower():
+            return company.capitalize()
+    return "the mentioned company"
+
+def get_company_insights(user_prompt: str) -> str:
+    company = extract_company_name(user_prompt)
+
+    prompt = f"""
+You are an expert career assistant.
+
+A user has asked a question about **{company}**. The question is:
+"{user_prompt}"
+
+✅ Please answer only what the user has asked. Do not include unrelated information.
+✅ Keep the answer relevant and concise.
+✅ If the user asked about interview process, focus on that.
+✅ If they asked about required skills, list only those.
+✅ If the question is general (like “tell me about Infosys”), give a brief overview.
+
+Make the response clear and helpful.
+    """.strip()
+
+    return get_gemma_response(prompt, max_tokens=500)

@@ -1,0 +1,20 @@
+Q: What is GenAI?
+A: GenAI (Generative Artificial Intelligence) refers to AI models that can generate new content such as text, images, code, or audio. Examples include ChatGPT, Gemini, Claude, and DALL·E. These models are trained on large datasets and can produce human-like responses.
+
+Q: What is RAG?
+A: RAG stands for Retrieval-Augmented Generation. It combines a retriever (like FAISS) to find relevant documents and a generator (like Gemini or GPT) to answer based on those documents. This improves accuracy by grounding responses in external knowledge.
+
+Q: What is LangChain?
+A: LangChain is a Python framework designed to build applications using language models. It helps in chaining prompts, integrating tools like search or databases, and building custom logic for chatbots and agents.
+
+Q: What is FAISS?
+A: FAISS (Facebook AI Similarity Search) is an open-source library used to index and search through large collections of text embeddings efficiently. It’s ideal for vector search in RAG systems.
+
+Q: What is Gemini?
+A: Gemini is Google’s family of Generative AI models. Gemini Pro and Gemini 1.5 are advanced LLMs capable of performing tasks like reasoning, summarization, translation, and code generation.
+
+Q: How does RAG work with Gemini?
+A: RAG with Gemini involves converting documents into embeddings, storing them in a vector store like FAISS, and retrieving the most relevant ones when a user asks a question. Gemini then generates an answer using those retrieved documents as context.
+
+Q: What is prompt engineering?
+A: Prompt engineering is the practice of crafting effective prompts to get the best results from language models. It includes techniques like using system prompts, few-shot examples, and instructions to guide the model’s behavior.

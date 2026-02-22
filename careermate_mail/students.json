@@ -1,0 +1,666 @@
+[
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false,
+    "discord_id": 1355405666432454807
+  },
+  {
+    "name": "suba_2",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": true,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false,
+    "discord_id": "1355410010267455618"
+  },
+  {
+    "name": "Subasri B",
+    "department": "CSE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "discord_id": "1355401387709825108",
+    "role": "student",
+    "name": "priyadharshini0647_77956"
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "department": "CSE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "domain": "data scientist",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false,
+    "discord_id": "1384417346621280356"
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "domain": "Web Developer",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "discord id": "1384403045697323048",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "domain": "Web Developer",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "discord_id": "1384403045697323048",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "domain": "Web Developer",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "discord_id": "1384403045697323048",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "discord_id": "1355410010267455618",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "department": "ECE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "department": "ECE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "department": "AI & DS",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "department": "IT",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "department": "ECE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "IT",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "department": "IT",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "department": "AI & DS",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "department": "ECE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "sathyasri B",
+    "department": "AI & DS",
+    "batch": "2027",
+    "email": "sathyasribalraj2056@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivi",
+    "department": "CSE",
+    "batch": "2025",
+    "email": "personalnive08@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "suba_2",
+    "department": "CSE",
+    "batch": "2026",
+    "email": "subasrib0712003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Sathyasribalraj",
+    "domain": "Data Scientist",
+    "department": "CSE",
+    "batch": "2028",
+    "email": "balu84233@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "nivaethika A S",
+    "domain": "Ai engineer",
+    "department": "AI & DS",
+    "batch": "2025",
+    "email": "nivaethika08@gmail.com",
+    "role": "alumni",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "Subasri B",
+    "department": "ECE",
+    "batch": "2025",
+    "email": "bsubasri07012003@gmail.com",
+    "role": "student",
+    "invite_sent": false,
+    "joined_discord": false
+  },
+  {
+    "name": "priya p",
+    "department": "IT",
+    "email": "priyadharshinip1008@gmail.com",
+    "role": "staff",
+    "invite_sent": false,
+    "joined_discord": false
+  }
+]
